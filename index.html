@@ -1,0 +1,55 @@
+<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Părțile de vorbire · Lucia Murzac</title><meta name="description" content="Fișă interactivă de limba română pentru clasa a IV-a. Autoare Lucia Murzac · CC BY 4.0.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf6eb;color:#183d36;font:17px/1.5 system-ui,sans-serif}main{width:min(900px,92%);margin:auto}nav,header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}nav{padding:20px 0;border-bottom:1px solid #d4d9c9;font-weight:750}button{font:inherit;color:inherit;font-weight:650;cursor:pointer;border:1px solid #b3c6b9;background:white;border-radius:14px;padding:12px 18px}button:hover:enabled{background:#eff6e9;border-color:#246953}nav button{font-size:15px;background:transparent;padding:9px 15px;border-radius:30px}h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(36px,6vw,62px);letter-spacing:-2px;margin:8px 0 12px}header{padding-top:16px}header svg{width:32%;align-self:flex-end}small{font-size:13px;text-transform:uppercase;font-weight:800;letter-spacing:1.6px;color:#925023}section,dialog{background:#fffefa;border:1px solid #dedccd;box-shadow:0 5px 0 #ede8da;border-radius:24px;padding:clamp(20px,4vw,38px)}.row{font-size:15px;font-weight:700}#bar{display:flex;gap:6px;margin:12px 0 28px}i{height:7px;border-radius:10px;background:#ebece4;flex:1}i.cur{background:#e9a339}i.good{background:#237957}i.bad{background:#d46542}h2{font-size:clamp(25px,4vw,38px);margin:16px 0 26px}mark{color:inherit;background:#ffdf87;border-radius:6px;padding:0 4px}#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}#choices button{text-align:left;display:flex;align-items:center;gap:14px}b.key{background:#e6f0e9;border-radius:9px;width:34px;text-align:center;line-height:34px}button:disabled{cursor:default;opacity:1}button.yes{background:#d7f2df;border-color:#257557}button.no{background:#ffe3d6;border-color:#be4b29}#note:not(:empty){padding:16px 0 0}button.primary{background:#195e4f;color:white;margin-top:18px}button.primary:hover:enabled{background:#114239}footer{font-size:14px;padding:22px 0;flex-wrap:wrap}a{color:#185e50}dialog{max-width:min(92%,530px);color:inherit}dialog p{margin:14px 0}dialog::backdrop{background:#122f2c80}button:focus-visible{outline:3px solid #b05f20;outline-offset:3px}
+@media(max-width:650px){body{font-size:16px}header{position:relative;padding:24px 0 20px}header svg{position:absolute;width:95px;right:0;bottom:0}header p{max-width:72%}h1{font-size:34px}nav{font-size:14px;padding:12px 0}#choices{grid-template-columns:1fr;gap:8px}#choices button{padding:8px 12px}#bar{margin-bottom:18px}footer{gap:5px}}
+</style><main>
+<nav><span>✦ &nbsp; Limba română</span><button onclick="document.querySelector('dialog').showModal()">Mic ghid</button></nav>
+<header><div><small>Fișă interactivă · Clasa a IV-a</small><h1>Părțile de vorbire</h1><p>Însoțește vulpița în pădure și descoperă rolul cuvintelor.</p></div>
+<svg viewBox="0 0 300 200" aria-hidden="true"><circle cx="158" cy="116" r="103" fill="#f7e7b7"/><circle cx="213" cy="55" r="23" fill="#efb848"/>
+<path fill="#86a889" d="M0 200Q50 89 160 157Q240 106 300 200"/>
+<g fill="#255c4e"><path id="tree" d="M40 36L14 96H27L5 139H20L0 177H36V200H44V177H81L60 139H74L53 96H66Z"/><use href="#tree" transform="translate(225 35) scale(.85)"/></g>
+<path fill="#45765b" d="M0 200Q143 153 300 200"/>
+<path fill="#d65c27" d="M151 194Q226 204 233 152Q240 112 217 100Q218 137 186 143Z"/><path fill="#fff4d9" d="M217 100Q241 117 233 152L222 143L219 151L207 134Q219 124 217 100"/>
+<path fill="#ec782e" d="M98 197Q99 137 135 115Q181 131 193 197Z"/><path fill="#fff5dc" d="M119 197Q113 166 136 140Q165 163 157 197"/>
+<path fill="#ed772c" d="M81 105L77 28Q107 41 118 61Q139 56 154 62Q173 38 195 29L193 108L208 121Q138 181 66 121Z"/>
+<path fill="#783d30" d="M89 83L86 45L110 67M165 68L186 46L184 85"/>
+<path fill="#fff5dc" d="M66 121Q104 93 137 132Q169 94 208 121Q140 184 66 121"/>
+<g fill="#203933"><ellipse cx="108" cy="100" rx="5" ry="7"/><ellipse cx="166" cy="100" rx="5" ry="7"/><path d="M127 127Q137 122 147 127Q137 146 127 127"/></g></svg></header>
+<section><div class="row"><span id="step"></span><span id="score"></span></div><div id="bar"></div><p id="task"></p><h2 id="sentence" tabindex="-1"></h2><div id="choices"></div><div id="note" role="status"></div><button class="primary" id="next" hidden></button></section>
+<footer><span>Material original de Lucia Murzac</span><a href="https://creativecommons.org/licenses/by/4.0/deed.ro" target="_blank" rel="noopener">CC BY 4.0 · Atribuire ↗</a></footer>
+<dialog><h2>Mic ghid</h2><p><b>Substantivul</b> denumește ființe, lucruri sau fenomene ale naturii. Exemple – urs, ghindă, ploaie.</p><p><b>Adjectivul</b> arată o însușire. În „urs curios”, cuvântul „curios” spune cum este ursul.</p><p><b>Verbul</b> exprimă o acțiune, o stare sau existența. În „Ursul doarme”, verbul este „doarme”.</p><p><b>Pronumele personal</b> ține locul unui substantiv. În „Ursul se trezește. El pleacă.”, „El” ține locul lui „ursul”.</p><button class="primary" onclick="this.closest('dialog').close()">Înapoi la fișă</button></dialog>
+<script>
+const data=[
+['O *vulpiță* pornește la drum.',0,'„Vulpiță” denumește o ființă. Este un substantiv.'],
+['Ea *urmărește* niște urme.',2,'Ce face vulpița? Urmărește. Cuvântul exprimă o acțiune, deci este verb.'],
+['Urmele *mici* duc spre râu.',1,'Cum sunt urmele? Mici. Adjectivul „mici” arată o însușire a urmelor.'],
+['Doi iepuri apar. *Ei* sar peste pietre.',3,'„Ei” ține locul substantivului „iepurii”. Este pronume personal.'],
+['Vulpița vede o *mare* de flori.',0,'„O mare de flori” înseamnă aici o întindere de flori. „Mare” este substantiv.'],
+['Pe o floare stă un fluture *mare*.',1,'Cum este fluturele? Mare. Aici „mare” este adjectiv, deoarece descrie fluturele.'],
+['Vulpița se oprește. *Ea* ascultă.',3,'„Ea” ține locul substantivului „vulpița”. Este pronume personal.'],
+['Seara, vulpița *doarme* în vizuină.',2,'„Doarme” exprimă o stare. Și cuvintele care exprimă stări pot fi verbe.']];
+const $=id=>document.getElementById(id),next=$('next'),box=$('choices'),names=['Substantiv','Adjectiv','Verb','Pronume personal'];
+let list,results,wrong;
+function begin(items){list=items;results=[];wrong=[];show()}
+function show(){
+let n=results.length,q=list[n],sum=results.filter(Boolean).length;
+$('step').textContent=q?'Exercițiul '+(n+1)+' din '+list.length:'Rezultatul tău';
+$('score').textContent='Scor '+sum+' / '+list.length;
+$('bar').innerHTML=list.map((_,j)=>'<i class="'+(j<n?results[j]?'good':'bad':j===n?'cur':'')+'"></i>').join('');
+box.replaceChildren();$('note').textContent='';next.hidden=true;
+if(!q){
+$('task').textContent=wrong.length?'Recitește explicațiile când reiei exercițiile.':'Ai identificat corect toate cuvintele din această rundă!';
+$('sentence').textContent=sum+' din '+list.length+' răspunsuri corecte';
+if(wrong.length){let b=document.createElement('button');b.textContent='Reia exercițiile greșite';b.onclick=()=>begin(wrong);box.append(b)}
+next.hidden=false;next.textContent='Reîncepe fișa';next.onclick=()=>begin(data);return}
+$('task').textContent='Ce parte de vorbire este cuvântul evidențiat?';
+$('sentence').innerHTML=q[0].replace('*','<mark>').replace('*','</mark>');
+names.forEach((name,j)=>{let b=document.createElement('button');b.innerHTML='<b class="key">'+ 'ABCD'[j]+'</b>'+name;box.append(b);b.onclick=()=>{
+let ok=j===q[1];results.push(ok);if(!ok){wrong.push(q);b.className='no'}
+for(let el of box.children)el.disabled=true;
+box.children[q[1]].className='yes';$('bar').children[n].className=ok?'good':'bad';
+$('score').textContent='Scor '+(sum+Number(ok))+' / '+list.length;
+$('note').textContent=(ok?'Corect! ':'Răspunsul corect este „'+names[q[1]].toLowerCase()+'”. ')+q[2];
+next.hidden=false;next.textContent=n+1===list.length?'Vezi rezultatul →':'Continuă →';next.onclick=()=>{show();$('sentence').focus()};next.focus({preventScroll:true})}})
+}begin(data)
+</script></main></html>
